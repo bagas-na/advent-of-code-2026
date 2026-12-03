@@ -98,3 +98,7 @@ yarn-error.log*
 .eslintcache
 .cache/
 # bun.lock / bun.lockb, package-lock.json should be committed
+
+
+# Specific per User input files are ignored
+/input/
